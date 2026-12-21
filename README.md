@@ -132,6 +132,21 @@ Standalone, fixed offline build of **LEGO NEXO KNIGHTS: MERLOK 2.0 (v1.4.3)** in
 
 > **Updating:** new releases are signed with the same key, so you can install updates directly over an existing `Merlok 2.0 1.4.3` installation without uninstalling or losing progress.
 
+## How to Install on Newer Android Versions (Android 14–16)
+
+Newer Android versions block installing older APKs with a low `targetSdk`. You can bypass this restriction directly on your phone without a PC or root:
+
+1. **Download the game APK** from Releases:
+2. **Install and start Shizuku** (video guide):
+   https://youtu.be/pLjp4wmA_CY?si=GpUgCrctnKE2Mwec
+3. **Download and install InstallWithOptions:**
+   https://github.com/zacharee/InstallWithOptions/releases
+4. **Grant Shizuku permission to InstallWithOptions**, open the app, and select the downloaded game APK.
+5. **Enable "Bypass Low Target SDK Block"** and tap **Install**.
+6. **Done — launch the game and play!**
+
+> **Note:** this method requires a device with 32-bit `armeabi-v7a` support. On strictly 64-bit-only (`arm64-v8a`) devices without a 32-bit compatibility layer, use a VM/emulator that supports `armeabi-v7a`.
+
 ### System Requirements
 
 - **OS:** Android 5.0 – Android 13+
